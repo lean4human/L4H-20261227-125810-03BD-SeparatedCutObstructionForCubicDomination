@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The isolates are distinct and have induced degree three in the dominating set. Finite handshaking makes the natural division by two exact. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "clause": "separated-cut-obstruction",
+      "conclusion": "The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "definitions": "Induced degree counts adjacent vertices within the selected finset. The bipartite cut keeps precisely the edges between sides. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "dependencies": "I followed the claims from page fourteen to Corollary 2 and Proposition 4 and checked the frozen definitions and the finite graph premises. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "hypotheses": "The dominating set has size one more than half the order and the cut has exactly two isolated vertices in it. The other cut degrees equal one. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "nonvacuity": "I checked minimum sets in graphs of orders eight, ten and twelve using the two branches separately. A separated ten-vertex example satisfies the exact frozen premises in Lean. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "quantifiers": "The graph is finite and simple with all degrees exactly three, and the stated branch is quantified over any qualifying minimum set. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "scope_and_credit": "This claim matches the corresponding branch of the fixed paper by Radić, Radić and Tepeh. The separated branch has a two-regular complement with one vertex fewer than half the graph order. Inducing on the dominating set with any single vertex removed cannot give degree two everywhere.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2f459fb6ffa8f2aab3a9948af9f608f7ef265c5ada7ab3e22c1047643b53bb42",
+  "repository": "lean4human/L4H-20261227-125810-03BD-SeparatedCutObstructionForCubicDomination",
+  "reviewer_operation": "site-review-w1uOdfFEV58VLZOOap_P5qYFWbB1-FM3MditCDekz4g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the exact bilingual claims, the source and the Lean definitions. The assumptions impose a minimum set and all cut degrees. The branch condition and conclusion match the page fourteen paragraph. Every complement vertex has one neighbor across the cut, hence two on its own side. Handshaking shows even graph order, so the size of the complement is one below half the order. Removing an ordinary vertex can lower both isolate degrees only when it is their common neighbor. Removing an isolate of internal degree three necessarily lowers some ordinary vertex from two to one. I verified the exact target in Lean.",
+  "source_digest": "6877a340dacd725923b2fe190fee8f44bb03d54a083328c15dcf0de4bd409c38",
+  "target_id": "proposition"
+}
